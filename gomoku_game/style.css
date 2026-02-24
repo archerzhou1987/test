@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.game-board {
+    display: inline-block;
+    position: relative;
+    width: 500px;
+    height: 500px;
+    background-color: #dcb35c;
+    border: 2px solid #8b4513;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    margin: 20px auto;
+}
+
+.grid-line {
+    position: absolute;
+    background-color: #000;
+}
+
+.horizontal-line {
+    width: 100%;
+    height: 1px;
+    left: 0;
+}
+
+.vertical-line {
+    width: 1px;
+    height: 100%;
+    top: 0;
+}
+
+.stone {
+    position: absolute;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.black-stone {
+    background: radial-gradient(circle at 30% 30%, #555, #000);
+}
+
+.white-stone {
+    background: radial-gradient(circle at 30% 30%, #fff, #ccc);
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.game-info {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.current-player, .game-mode {
+    margin: 5px 0;
+}
+
+.game-status {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 20px;
+}
